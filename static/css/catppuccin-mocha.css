@@ -1,0 +1,86 @@
+/* Catppuccin Mocha - Hugo Bear Blog color overrides */
+:root {
+  color-scheme: dark;
+  --ctp-base: #1e1e2e;
+  --ctp-mantle: #181825;
+  --ctp-crust: #11111b;
+  --ctp-surface0: #313244;
+  --ctp-surface1: #45475a;
+  --ctp-surface2: #585b70;
+  --ctp-overlay2: #9399b2;
+  --ctp-subtext0: #a6adc8;
+  --ctp-subtext1: #bac2de;
+  --ctp-text: #cdd6f4;
+  --ctp-lavender: #b4befe;
+  --ctp-blue: #89b4fa;
+  --ctp-mauve: #cba6f7;
+  --ctp-pink: #f5c2e7;
+  --ctp-green: #a6e3a1;
+  --ctp-red: #f38ba8;
+  --ctp-yellow: #f9e2af;
+  --ctp-peach: #fab387;
+  --ctp-teal: #94e2d5;
+  --ctp-rosewater: #f5e0dc;
+
+  /* Bear Blog's existing theme variables */
+  --background-color: var(--ctp-base);
+  --heading-color: var(--ctp-text);
+  --text-color: var(--ctp-text);
+  --link-color: var(--ctp-blue);
+  --visited-color: var(--ctp-lavender);
+  --blockquote-color: var(--ctp-subtext1);
+}
+
+html, body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+header .title h1, header .title, main h2, main h3 {
+  color: var(--ctp-mauve);
+}
+
+main h1, main h4, main h5, main h6, strong, b {
+  color: var(--heading-color);
+}
+
+a { color: var(--link-color); }
+a:visited { color: var(--visited-color); }
+nav a, nav a:visited { color: var(--link-color); }
+header .title:visited, header .title:hover { color: var(--ctp-mauve); }
+a:hover, nav a:hover, ul.blog-posts li a:hover {
+  color: var(--ctp-pink);
+}
+
+footer, time, figcaption, small { color: var(--ctp-subtext0); }
+hr { border-top-color: var(--ctp-surface2); }
+blockquote {
+  border-left-color: var(--ctp-mauve);
+  color: var(--blockquote-color);
+}
+
+:not(pre) > code:not(.language-text) {
+  background: var(--ctp-surface0);
+  color: var(--ctp-peach);
+}
+pre, .highlight, .code {
+  background-color: var(--ctp-mantle);
+  border-radius: 4px;
+}
+pre { padding: 0.85em; overflow-x: auto; box-sizing: border-box; }
+pre code { padding: 0; background-color: transparent; }
+.highlight, .code { border: 1px solid var(--ctp-surface1); }
+.highlight pre, .code pre { margin: 0; }
+
+th, td { border-color: var(--ctp-surface1); }
+th { background-color: var(--ctp-surface0); }
+input, textarea, select, button {
+  background-color: var(--ctp-surface0);
+  color: var(--ctp-text);
+  border: 1px solid var(--ctp-overlay2);
+}
+input::placeholder, textarea::placeholder { color: var(--ctp-subtext0); }
+button:hover { border-color: var(--ctp-mauve); }
+:focus-visible { outline: 2px solid var(--ctp-lavender); outline-offset: 3px; }
+::selection { background-color: #9399b24d; color: var(--ctp-text); }
+mark { color: var(--ctp-base); background-color: var(--ctp-yellow); }
